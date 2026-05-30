@@ -1,0 +1,6 @@
+{
+  "name": "Pretérito Perfecto: Armenian-Spanish Learning Games",
+  "description": "Five fun interactive games with step-by-step explanations from Pedro de Ramirez and Ernesto de Lopez to master the Spanish Pretérito Perfecto tense, from Armenian (and Russian) to Spanish.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
